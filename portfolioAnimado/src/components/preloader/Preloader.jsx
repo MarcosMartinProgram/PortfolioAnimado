@@ -284,7 +284,7 @@ const Preloader = ({ onDone }) => {
       <div className="plInner">
         <div className="plTop">
           <span className="plBrand">
-            marcos<span>.martin</span>
+            MARCOS<span> MARTIN</span>
           </span>
           <span className="plPhase">portfolio / 2026</span>
         </div>

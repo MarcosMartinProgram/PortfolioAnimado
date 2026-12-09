@@ -17,10 +17,12 @@ const Navbar = () => {
     <header className="navbar">
       <div className="navbarInner">
         <a className="brand" href="#inicio" aria-label="Marcos Martin">
-          <span className="brandMark" aria-hidden="true">
-            MM
+          <span className="brandWord" aria-hidden="true">
+            MARCOS MARTIN
           </span>
-          <span className="brandName">Marcos Martin</span>
+          <span className="brandScript" aria-hidden="true">
+            {t.dive.script}
+          </span>
         </a>
 
         <nav className="desktopNav" aria-label={t.a11y.mainNav}>

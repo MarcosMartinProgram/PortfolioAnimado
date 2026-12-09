@@ -86,9 +86,12 @@
 }
 
 .plBrand {
-  color: rgba(238, 241, 247, 0.72);
-  letter-spacing: 0.08em;
-  text-transform: none;
+  color: #fff;
+  font-family: "Inter Tight", "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
 }
 
 .plBrand span {
