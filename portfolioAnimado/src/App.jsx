@@ -4,10 +4,9 @@ import About from './components/about/About';
 import Contact from './components/contact/Contact';
 import Cursor from './components/cursor/Cursor';
 import Footer from './components/footer/Footer';
-import Hero from './components/hero/Hero';
+import LaptopDive from './components/laptopdive/LaptopDive';
 import Navbar from './components/navbar/Navbar';
 import Parallax from './components/parallax/Parallax';
-import Portfolio from './components/portfolio/Portfolio';
 import Preloader from './components/preloader/Preloader';
 import { shouldShowIntro } from './components/preloader/intro';
 import Services from './components/services/Services';
@@ -26,11 +25,9 @@ const App = () => {
       <Cursor />
       <Navbar />
       <main id="contenido">
-        <Hero started={introDone} />
+        <LaptopDive started={introDone} />
         <Parallax type="services" />
         <Services />
-        <Parallax type="portfolio" />
-        <Portfolio />
         <About />
         <Contact />
       </main>

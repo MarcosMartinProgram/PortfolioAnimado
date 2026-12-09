@@ -29,6 +29,27 @@ export const content = {
       sobreMi: 'Sobre mí',
       contacto: 'Contacto',
     },
+    dive: {
+      script: 'full-stack',
+      hint: 'scrolleá para entrar al trabajo',
+      badge: {
+        titleA: 'DEVELOPER',
+        titleB: 'CARD',
+        year: '2026',
+        role: 'FULL STACK // DEVELOPER',
+        rows: [
+          { label: 'NOMBRE', value: 'MARCOS MARTIN' },
+          { label: 'ENFOQUE', value: 'FULL STACK' },
+          { label: 'GITHUB', value: '@MARCOSMARTINPROGRAM' },
+          { label: 'EMAIL', value: 'MARTINMARCOSPABLO@GMAIL.COM' },
+        ],
+      },
+      prev: 'caso anterior',
+      next: 'siguiente caso',
+      last: 'seguir bajando',
+      back: 'volver al inicio',
+      screen: 'Ver el siguiente proyecto',
+    },
     hero: {
       eyebrow: 'Disponible para trabajar · Argentina',
       titleA: 'Desarrollador',
@@ -81,6 +102,7 @@ export const content = {
         {
           title: 'PetShop Patitas',
           subtitle: 'POS + rentabilidad',
+          hook: 'POS con venta por peso, caja y rentabilidad neta en un solo lugar.',
           desc: 'Punto de venta para pet shops: venta por peso, carrito, turnos, clientes con mascotas, arqueo de caja y rentabilidad neta. Frontend Next.js, API Fastify, PostgreSQL y cobro con Mercado Pago.',
           tags: ['Next.js', 'Fastify', 'PostgreSQL', 'Prisma'],
           image: '/projects/petshoppatitas.png',
@@ -90,6 +112,7 @@ export const content = {
         {
           title: 'Super Mitre',
           subtitle: 'E-commerce + punto de venta',
+          hook: 'Punto de venta, tienda online y app Android para un supermercado.',
           desc: 'Ecosistema de punto de venta para supermercado: tienda online, caja, control de stock y app Android para ventas en campo. Backend con MySQL, Sequelize y Mercado Pago.',
           tags: ['React', 'Node.js', 'MySQL', 'Kotlin'],
           image: '/projects/supermitre.jpg',
@@ -99,6 +122,7 @@ export const content = {
         {
           title: 'Clínica SePrice',
           subtitle: 'Gestión clínica',
+          hook: 'Turnos, pacientes y sala de espera con permisos por rol.',
           desc: 'Sistema para clínicas con pacientes, turnos, profesionales y sala de espera. Autenticación y permisos por rol para recepción, médicos y administración.',
           tags: ['React', 'Tailwind', 'Vite'],
           image: '/projects/clinica.jpg',
@@ -108,6 +132,7 @@ export const content = {
         {
           title: 'TodoStock S.A.',
           subtitle: 'Gestión mayorista',
+          hook: 'Productos, proveedores y cuenta corriente para una distribuidora.',
           desc: 'Sistema para distribuidora: productos, proveedores, ventas, comprobantes y cuenta corriente. Autenticación JWT con roles ADMIN / VENTAS / COMPRAS.',
           tags: ['Node.js', 'Express', 'MongoDB', 'JWT'],
           image: '/projects/todostock.jpg',
@@ -117,6 +142,7 @@ export const content = {
         {
           title: 'MPM Labs',
           subtitle: 'Empresa de software',
+          hook: 'El sitio de mi empresa: portfolio, casos y SEO prerenderizado.',
           desc: 'Mi empresa de desarrollo de software. Diseñé y construí el sitio corporativo: portafolio de proyectos, detalle por caso y SEO prerenderizado.',
           tags: ['React 19', 'React Router', 'GSAP', 'Supabase'],
           image: '/projects/mpmlabs.jpg',
@@ -126,6 +152,7 @@ export const content = {
         {
           title: 'Tienda Luna',
           subtitle: 'Landing de marca',
+          hook: 'Landing streetwear con preloader animado y galería editorial.',
           desc: 'Landing de streetwear con preloader animado, scroll suave y galería editorial. Optimizada para móvil.',
           tags: ['React', 'Tailwind', 'Motion', 'Lenis'],
           image: '/projects/tiendaluna.jpg',
@@ -135,6 +162,7 @@ export const content = {
         {
           title: 'E-commerce React',
           subtitle: 'Catálogo y carrito',
+          hook: 'Catálogo, carrito persistente y panel de administración.',
           desc: 'Tienda con catálogo, filtros, carrito persistente y panel de administración para productos y categorías. Trabajo final del Informatorio.',
           tags: ['React', 'TypeScript', 'React Query'],
           image: '/projects/ecommerce.webp',
@@ -214,6 +242,27 @@ export const content = {
       sobreMi: 'About',
       contacto: 'Contact',
     },
+    dive: {
+      script: 'full-stack',
+      hint: 'scroll into the work',
+      badge: {
+        titleA: 'DEVELOPER',
+        titleB: 'CARD',
+        year: '2026',
+        role: 'FULL STACK // DEVELOPER',
+        rows: [
+          { label: 'NAME', value: 'MARCOS MARTIN' },
+          { label: 'FOCUS', value: 'FULL STACK' },
+          { label: 'GITHUB', value: '@MARCOSMARTINPROGRAM' },
+          { label: 'EMAIL', value: 'MARTINMARCOSPABLO@GMAIL.COM' },
+        ],
+      },
+      prev: 'previous case',
+      next: 'next case',
+      last: 'keep scrolling',
+      back: 'back to start',
+      screen: 'View the next project',
+    },
     hero: {
       eyebrow: 'Open to work · Argentina',
       titleA: 'Full Stack',
@@ -266,6 +315,7 @@ export const content = {
         {
           title: 'PetShop Patitas',
           subtitle: 'POS + profitability',
+          hook: 'POS with sales by weight, cash control and net profitability in one place.',
           desc: 'Point of sale for pet shops: sales by weight, cart, appointments, clients with pets, cash reconciliation and net profitability. Next.js frontend, Fastify API, PostgreSQL and Mercado Pago payments.',
           tags: ['Next.js', 'Fastify', 'PostgreSQL', 'Prisma'],
           image: '/projects/petshoppatitas.png',
@@ -275,6 +325,7 @@ export const content = {
         {
           title: 'Super Mitre',
           subtitle: 'E-commerce + point of sale',
+          hook: 'Point of sale, online store and Android app for a supermarket.',
           desc: 'Point-of-sale ecosystem for a supermarket: online store, cash register, inventory control and an Android app for field sales. Backend with MySQL, Sequelize and Mercado Pago.',
           tags: ['React', 'Node.js', 'MySQL', 'Kotlin'],
           image: '/projects/supermitre.jpg',
@@ -284,6 +335,7 @@ export const content = {
         {
           title: 'Clínica SePrice',
           subtitle: 'Clinic management',
+          hook: 'Appointments, patients and waiting room with role-based permissions.',
           desc: 'Clinic system with patients, appointments, professionals and waiting room. Authentication and role-based permissions for reception, doctors and administration.',
           tags: ['React', 'Tailwind', 'Vite'],
           image: '/projects/clinica.jpg',
@@ -293,6 +345,7 @@ export const content = {
         {
           title: 'TodoStock S.A.',
           subtitle: 'Wholesale management',
+          hook: 'Products, suppliers and running accounts for a distributor.',
           desc: 'Distribution system: products, suppliers, sales, invoices and running account. JWT authentication with ADMIN / SALES / PURCHASES roles.',
           tags: ['Node.js', 'Express', 'MongoDB', 'JWT'],
           image: '/projects/todostock.jpg',
@@ -302,6 +355,7 @@ export const content = {
         {
           title: 'MPM Labs',
           subtitle: 'Software company',
+          hook: 'My company site: portfolio, case pages and prerendered SEO.',
           desc: 'My software development company. I designed and built the corporate site: project portfolio, case detail pages and prerendered SEO.',
           tags: ['React 19', 'React Router', 'GSAP', 'Supabase'],
           image: '/projects/mpmlabs.jpg',
@@ -311,6 +365,7 @@ export const content = {
         {
           title: 'Tienda Luna',
           subtitle: 'Brand landing page',
+          hook: 'Streetwear landing with an animated preloader and editorial gallery.',
           desc: 'Streetwear landing with an animated preloader, smooth scroll and editorial gallery. Mobile-first.',
           tags: ['React', 'Tailwind', 'Motion', 'Lenis'],
           image: '/projects/tiendaluna.jpg',
@@ -320,6 +375,7 @@ export const content = {
         {
           title: 'React E-commerce',
           subtitle: 'Catalog and cart',
+          hook: 'Catalog, persistent cart and an admin panel.',
           desc: 'Store with catalog, filters, persistent cart and an admin panel for products and categories. Informatorio final project.',
           tags: ['React', 'TypeScript', 'React Query'],
           image: '/projects/ecommerce.webp',
