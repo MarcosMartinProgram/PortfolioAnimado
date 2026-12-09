@@ -115,7 +115,7 @@
   top: 236px;
   z-index: 6;
   margin: 0;
-  color: #fff;
+  color: var(--accent);
   font-family: "Caveat Brush", cursive;
   font-size: 82px;
   font-weight: 400;
@@ -898,7 +898,7 @@
     position: absolute;
     right: 6vw;
     top: calc(96 * var(--n) + 12px + 14vw);
-    color: #fff;
+    color: var(--accent);
     font-family: "Caveat Brush", cursive;
     font-size: 15vw;
     line-height: 1;
