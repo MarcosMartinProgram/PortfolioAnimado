@@ -2,28 +2,35 @@
 
 Sitio personal de Marcos Martin, desarrollador full stack. Un solo scroll con presentación, servicios, proyectos y contacto, en español e inglés.
 
-![Vista previa del portfolio](portfolioAnimado/docs/preview.jpg)
+![Hero](portfolioAnimado/docs/hero.png)
+
+![Proyectos](portfolioAnimado/docs/proyectos.png)
+
+![Contacto](portfolioAnimado/docs/contacto.png)
 
 ## Stack
 
 - React 18 + Vite 4
 - Framer Motion para las transiciones y el parallax
 - SCSS con tokens de color y tipografía
-- EmailJS para el formulario de contacto
-- DM Sans (Google Fonts)
+- Supabase para el formulario de contacto
+- Google Fonts: DM Sans (texto), Inter Tight (títulos), Caveat Brush (script) y Anton (títulos de proyectos)
 
 ## Estructura
 
 ```
 portfolioAnimado/
+├── docs/              # capturas del sitio (hero, proyectos, contacto)
 ├── public/            # imágenes y favicon
 └── src/
-    ├── components/    # navbar, hero, servicios, proyectos, about, contacto, footer
+    ├── components/    # preloader, cursor, navbar, laptopdive, parallax, services, about, contact, footer
     ├── context/       # provider de idioma ES/EN
     ├── content.js     # todos los textos en español e inglés
     ├── app.scss       # estilos globales y utilidades
     └── App.jsx
 ```
+
+La sección principal del sitio es `components/laptopdive/`: una escena de scroll con un laptop que se abre y recorre los proyectos. Los componentes `hero/` y `portfolio/` siguen en el repo pero ya no se renderizan.
 
 ## Desarrollo
 
@@ -35,6 +42,14 @@ npm run dev
 
 Disponible en `http://localhost:5173`.
 
+Para verificar cambios antes de subirlos:
+
+```bash
+cd portfolioAnimado
+npm run lint
+npm run build
+```
+
 ## Build
 
 ```bash
@@ -45,12 +60,11 @@ npm run preview
 
 ## Variables de entorno
 
-El formulario usa EmailJS. Copiá `portfolioAnimado/.env.example` a `portfolioAnimado/.env.local` y completá las claves si querés usar tu propia cuenta:
+El formulario de contacto envía a Supabase. Copiá `portfolioAnimado/.env.example` a `portfolioAnimado/.env.local` y completá las claves si querés usar tu propia cuenta:
 
 ```
-VITE_EMAILJS_SERVICE_ID=
-VITE_EMAILJS_TEMPLATE_ID=
-VITE_EMAILJS_PUBLIC_KEY=
+VITE_SUPABASE_URL=
+VITE_SUPABASE_ANON_KEY=
 ```
 
 Sin variables definidas, el sitio usa la configuración pública por defecto del proyecto.
